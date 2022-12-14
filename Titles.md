@@ -14,3 +14,7 @@ say, 2189, then your highest rating is still 2223, so you can
 claim your title via the `nm` command. The same applies for all
 the other titles. The commands needed for each title are shown next
 to them.
+<br>
+**UPDATE:** After you hit the rating requirement for any title, that
+title gets added to your **Title Inventory**, from which you can equip
+any title you have using the mentioned commands (`nm`, `lm` etc).
