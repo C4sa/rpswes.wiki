@@ -3,10 +3,10 @@ which is a fancy way of showing off your skill and mostly
 your luck. There are 4 titles in total:
 
 New Master [NM]: 2200+ rating `nm`<br>
-Local Master [LM]: 2400+ rating `lm`
-Casual Master [CM]: 2600+ rating `cm`
-Grandmaster [GM]: 3000+ rating `gm`
-
+Local Master [LM]: 2400+ rating `lm`<br>
+Casual Master [CM]: 2600+ rating `cm`<br>
+Grandmaster [GM]: 3000+ rating `gm`<br>
+<br>
 All rating margins above require a highest rating. For example,
 if you won a game and got to 2223, and that also was your
 highest rating yet, but then lost a game and dropped to, let's
