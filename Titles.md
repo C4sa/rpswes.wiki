@@ -2,7 +2,7 @@ After reaching a certain rating, you can receive a title,
 which is a fancy way of showing off your skill and mostly
 your luck. There are 4 titles in total:
 
-New Master [NM]: 2200+ rating `nm`
+New Master [NM]: 2200+ rating `nm`<br>
 Local Master [LM]: 2400+ rating `lm`
 Casual Master [CM]: 2600+ rating `cm`
 Grandmaster [GM]: 3000+ rating `gm`
